@@ -1,0 +1,2 @@
+# Diretório reservado para persistência do banco SQLite local (consud.db).
+# Arquivos *.db permanecem fora do versionamento Git.

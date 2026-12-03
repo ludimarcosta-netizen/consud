@@ -1,0 +1,64 @@
+name: portal-consud-goias
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    init: true
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      SQLITE_PATH: /app/database/consud.db
+      SQLITE_JOURNAL_MODE: DELETE
+      # Em produção com PostgreSQL, defina DATABASE_URL:
+      # DATABASE_URL: ${APP_DATABASE_URL}
+      APP_ORIGIN: ${APP_ORIGIN:-}
+    ports:
+      - "${PORTAL_PORT:-3300}:3000"
+    volumes:
+      - ./database:/app/database
+    networks:
+      - consud_internal
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 25s
+      retries: 3
+
+  # Serviço opcional de PostgreSQL 16 para ambiente de produção multi-usuário.
+  # Para ativar: `docker compose --profile postgres up -d` e informe APP_DATABASE_URL.
+  db:
+    image: postgres:16
+    profiles: ["postgres"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: portal_owner
+      POSTGRES_DB: portal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-consud_owner_dev}
+      POSTGRES_APP_PASSWORD: ${POSTGRES_APP_PASSWORD:-consud_app_dev}
+    volumes:
+      - consud_pgdata:/var/lib/postgresql/data
+      - ./infra/postgres-init.sql:/docker-entrypoint-initdb.d/10-app.sql:ro
+    networks:
+      - consud_internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal_owner -d portal"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+networks:
+  consud_internal:
+    driver: bridge
+
+volumes:
+  consud_database:
+  consud_pgdata:

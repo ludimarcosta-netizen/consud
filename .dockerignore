@@ -1,0 +1,14 @@
+.git/
+.codegraph/
+tmp/
+database/*.db*
+sistema/node_modules/
+sistema/.next/
+sistema/tsconfig.tsbuildinfo
+sistema/test-results/
+sistema/playwright-report/
+sistema/.env
+sistema/.env.*
+!sistema/.env.example
+.env
+.env.*

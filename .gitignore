@@ -1,0 +1,25 @@
+# Dependencies & build
+node_modules/
+sistema/node_modules/
+sistema/.next/
+sistema/out/
+sistema/tsconfig.tsbuildinfo
+
+# Local databases & test artifacts
+database/*.db
+database/*.db-*
+database/*.sqlite*
+sistema/test-results/
+sistema/playwright-report/
+tmp/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+sistema/.env
+sistema/.env.*
+!sistema/.env.example
+
+# Agent local caches
+.codegraph/
