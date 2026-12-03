@@ -23,21 +23,16 @@ export default async function HomePage() {
     <main id="conteudo" className="civic-home">
       <section className="container civic-welcome">
         <div>
-          <span className="eyebrow">SUDOESTE GOIANO · SAÚDE REGIONALIZADA</span>
-          <h1>
-            Cooperação intermunicipal.
-            <br />
-            Transparência à vista.
-          </h1>
+          <h1>Consórcio Intermunicipal de Saúde do Sudoeste de Goiás</h1>
           <p>
             O CONSUD GOIÁS integra municípios do Sudoeste de Goiás na contratação de serviços
-            especializados de saúde, compras compartilhadas e gestão pública transparente.
+            especializados de saúde, compras compartilhadas e gestão regional da saúde.
           </p>
           <div className="civic-welcome-actions">
             <Link href="/transparencia" className="button hero-cta">
               Portal da Transparência <ArrowUpRight size={18} aria-hidden />
             </Link>
-            <Link href="/atendimento/e-sic" className="button hero-secondary">
+            <Link href="/atendimento" className="button hero-secondary">
               e-SIC e Ouvidoria
             </Link>
           </div>
@@ -45,7 +40,7 @@ export default async function HomePage() {
         <div className="hero-photo-frame">
           <img
             src="/images/hero-policlinica.jpg"
-            alt="Fachada moderna da sede administrativa e policlínica regional do CONSUD GOIÁS"
+            alt="Imagem ilustrativa de uma policlínica regional"
           />
         </div>
       </section>
@@ -85,18 +80,13 @@ export default async function HomePage() {
           <div className="campaign-mark">
             <ShieldCheck size={72} aria-hidden />
             <span>
-              CONTROLE
+              AVALIAÇÃO INTERNA
               <br />
               <strong>PNTP · {pntp.overallPercent}%</strong>
             </span>
           </div>
           <div>
-            <span className="eyebrow">CONFORMIDADE PNTP / ATRICON / TCM-GO</span>
-            <h2>
-              Contas abertas.
-              <br />
-              Acesso livre sem cadastro.
-            </h2>
+            <h2>Contas públicas e dados abertos</h2>
             <p>
               Consulte contratos de rateio, licitações compartilhadas, despesas, receitas, folha de
               pessoal e indicadores de saúde em formato aberto (CSV e JSON).
@@ -109,7 +99,7 @@ export default async function HomePage() {
                 href="/transparencia/criterios"
                 className="button secondary"
               >
-                Ver Matriz PNTP ({pntp.sealEstimate})
+                Ver critérios de transparência
               </Link>
             </div>
           </div>
@@ -119,7 +109,6 @@ export default async function HomePage() {
       <section className="section-band container" aria-labelledby="home-news-heading">
         <div className="section-title">
           <div>
-            <span className="eyebrow">COMUNICAÇÃO OFICIAL</span>
             <h2 id="home-news-heading">Últimas notícias do consórcio</h2>
           </div>
           <Link href="/noticias" className="text-link">
@@ -157,7 +146,6 @@ export default async function HomePage() {
       <section className="section-band container" aria-labelledby="home-muni-heading">
         <div className="section-title">
           <div>
-            <span className="eyebrow">ABRANGÊNCIA REGIONAL</span>
             <h2 id="home-muni-heading">Municípios Consorciados do Sudoeste Goiano</h2>
           </div>
           <Link href="/municipios" className="text-link">

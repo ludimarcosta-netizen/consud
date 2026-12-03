@@ -1,13 +1,16 @@
 import { Header, Footer } from "@/components/header";
 
+import { siteLogoUrl } from "@/lib/site-logo";
+
 export const dynamic = "force-dynamic";
 
-export default function PublicLayout({ children }: { children: React.ReactNode }) {
+export default async function PublicLayout({ children }: { children: React.ReactNode }) {
+  const logoUrl = await siteLogoUrl();
   return (
     <div className="public-portal">
-      <Header />
+      <Header logoUrl={logoUrl} />
       {children}
-      <Footer />
+      <Footer logoUrl={logoUrl} />
     </div>
   );
 }

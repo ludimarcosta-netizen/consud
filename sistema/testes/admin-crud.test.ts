@@ -11,6 +11,8 @@ import { closeDatabase, db } from "../lib/db";
 import { runSeed } from "../scripts/seed";
 import { transparencyRecordInputSchema, newsInputSchema, municipalityInputSchema } from "../lib/domain";
 import { listAuditLogs } from "../lib/queries";
+import { defaultLogo, logoMimeType, siteLogoUrl } from "../lib/site-logo";
+import { GET as getLogo } from "../app/api/logo/route";
 import { auditLog } from "../lib/auth";
 
 describe("Validações de domínio do painel administrativo e auditoria", () => {
@@ -69,6 +71,27 @@ describe("Validações de domínio do painel administrativo e auditoria", () => 
       annualRateio: 250000,
     });
     assert.equal(muniBad.success, false);
+  });
+
+  it("serve o logo persistido e volta ao padrão ao restaurar", async () => {
+    const png = Buffer.from(
+      "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j1ioAAAAASUVORK5CYII=",
+      "base64",
+    );
+    assert.equal(await siteLogoUrl(), defaultLogo);
+    assert.throws(() => logoMimeType(Buffer.from("<svg/>")));
+    await db().prepare(
+      "INSERT INTO site_logo(id, revision, mime_type, content) VALUES (1, ?, ?, ?)",
+    ).run("test-revision", logoMimeType(png), png);
+
+    assert.equal(await siteLogoUrl(), "/api/logo?v=test-revision");
+    const response = await getLogo();
+    assert.equal(response.headers.get("content-type"), "image/png");
+    assert.deepEqual(Buffer.from(await response.arrayBuffer()), png);
+
+    await db().prepare("DELETE FROM site_logo WHERE id = 1").run();
+    assert.equal(await siteLogoUrl(), defaultLogo);
+    assert.equal((await getLogo()).headers.get("location"), defaultLogo);
   });
 
   it("grava trilha de auditoria administrativa", async () => {

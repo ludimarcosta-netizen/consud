@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS site_header (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  subtitle TEXT NOT NULL,
+  title TEXT NOT NULL
+);

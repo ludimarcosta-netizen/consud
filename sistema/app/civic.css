@@ -3,7 +3,7 @@
   --brand-blue: #006aa7;
   --brand-navy: #0f2e42;
   --blue-pale: #e8f3fa;
-  --portal-surface: #f2f5f7;
+  --portal-surface: #fafaf9;
   background: var(--portal-surface);
   min-height: 100vh;
 }
@@ -122,8 +122,9 @@
   object-fit: contain;
 }
 
-.civic-brand-title {
-  display: none;
+.civic-navigation > .brand .brand-logo {
+  width: clamp(180px, 61vw, 280px);
+  height: clamp(60px, 20vw, 92px);
 }
 
 .public-portal .civic-header .desktop-navigation {
@@ -158,7 +159,7 @@
   width: min(320px, calc(100vw - 32px));
   background: var(--canvas);
   padding: 10px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--soft);
   box-shadow: 0 12px 32px #0f2e4226;
 }
@@ -259,22 +260,6 @@
     grid-row: 1;
     justify-content: flex-start;
   }
-  .civic-brand-title {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    border-left: 2px solid var(--soft);
-    padding-left: 16px;
-    color: var(--brand-navy);
-    line-height: 1.2;
-    font-size: 0.92rem;
-    font-weight: 500;
-  }
-  .civic-brand-title strong {
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-  }
   .public-portal .civic-header .desktop-navigation {
     grid-column: 2 / 4;
     grid-row: 2;
@@ -334,7 +319,7 @@
   align-items: center;
   gap: 32px;
   padding: 36px 40px;
-  background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-blue) 100%);
+  background: var(--brand-navy);
   color: #fff;
   border-radius: 14px;
   overflow: hidden;
@@ -376,9 +361,8 @@
 }
 
 .hero-photo-frame {
-  border-radius: 12px;
+  border-radius: 8px;
   overflow: hidden;
-  border: 2px solid #ffffff30;
   aspect-ratio: 16 / 10;
   background: #0b2231;
 }
@@ -402,11 +386,10 @@
 .featured-story {
   display: flex;
   flex-direction: column;
-  border-radius: 12px;
+  border-radius: 8px;
   overflow: hidden;
   background: var(--canvas);
   border: 1px solid var(--soft);
-  box-shadow: 0 2px 6px #0f2e4208;
 }
 
 .featured-visual {
@@ -447,13 +430,12 @@
 /* Audience Services */
 .audience-services {
   background: var(--canvas);
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--soft);
   overflow: hidden;
   height: 100%;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 2px 6px #0f2e4208;
 }
 
 .civic-shortcuts {
@@ -614,8 +596,6 @@
   align-items: flex-end;
   gap: 16px;
   margin-bottom: 24px;
-  border-left: 4px solid var(--brand-blue);
-  padding-left: 16px;
 }
 
 .section-title h2 {
@@ -632,7 +612,7 @@
   display: flex;
   flex-direction: column;
   background: var(--canvas);
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--soft);
   overflow: hidden;
   transition: transform 0.16s ease, border-color 0.16s ease;
@@ -703,7 +683,7 @@
 
 .transparency-filter-panel {
   background: var(--canvas);
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--soft);
   overflow: hidden;
 }
@@ -783,7 +763,7 @@
   padding: 18px;
   margin-bottom: 14px;
   background: var(--canvas);
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--soft);
   transition: border-color 0.16s ease, transform 0.16s ease;
 }
@@ -820,7 +800,7 @@
 .citizen-banner {
   background: var(--blue-pale);
   border: 1px solid #c6dfef;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 28px 32px;
   display: flex;
   align-items: center;
@@ -962,4 +942,19 @@
 .high-contrast .public-portal .footer-bottom {
   background: #000000;
   color: #ffffff;
+}
+
+.brand-logo {
+  object-fit: contain;
+  object-position: left center;
+}
+
+.public-portal .section-title h2 {
+  letter-spacing: -0.025em;
+}
+
+.public-portal .news-card,
+.public-portal .featured-story,
+.public-portal .kpi-card {
+  border-color: #e5e3df;
 }

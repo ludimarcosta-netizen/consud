@@ -3,6 +3,8 @@ import { currentUser } from "@/lib/auth";
 import { roleLabels } from "@/lib/domain";
 import { AdminNav } from "@/components/admin-nav";
 
+import { siteLogoUrl } from "@/lib/site-logo";
+
 export const dynamic = "force-dynamic";
 
 export default async function ProtectedAdminLayout({
@@ -19,6 +21,7 @@ export default async function ProtectedAdminLayout({
         Pular para o conteúdo
       </a>
       <AdminNav
+        logoUrl={await siteLogoUrl()}
         user={{
           name: user.name,
           email: user.email,

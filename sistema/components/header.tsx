@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -48,31 +49,25 @@ const footerLinks = [
   },
 ];
 
-export function ConsudBrand({ compact = false, admin = false }: { compact?: boolean; admin?: boolean }) {
+export function ConsudBrand({ compact = false, admin = false, logoUrl }: { compact?: boolean; admin?: boolean; logoUrl: string }) {
   return (
     <Link
       href={admin ? "/admin" : "/"}
       className="brand"
       aria-label={admin ? "Início do painel administrativo" : "CONSUD GOIÁS — página inicial"}
     >
-      <img
-        src="/brand/logo-consud.svg"
+      <Image unoptimized
+        src={logoUrl}
         alt="CONSUD GOIÁS — Consórcio Intermunicipal de Saúde do Sudoeste de Goiás"
-        width={compact ? 140 : 172}
-        height={compact ? 46 : 56}
+        width={compact ? 140 : 280}
+        height={compact ? 46 : 92}
         className="brand-logo"
       />
-      {!compact && (
-        <span className="civic-brand-title">
-          <span>Consórcio Intermunicipal de Saúde</span>
-          <strong>CONSUD GOIÁS</strong>
-        </span>
-      )}
     </Link>
   );
 }
 
-export function Header() {
+export function Header({ logoUrl }: { logoUrl: string }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -107,7 +102,7 @@ export function Header() {
 
       <header className="civic-header">
         <div className="container civic-navigation">
-          <ConsudBrand />
+          <ConsudBrand logoUrl={logoUrl} />
 
           <nav className="desktop-navigation" aria-label="Navegação principal">
             {navLinks.map((item) => (
@@ -181,12 +176,12 @@ export function Header() {
   );
 }
 
-export function Footer() {
+export function Footer({ logoUrl }: { logoUrl: string }) {
   return (
     <footer className="footer">
       <div className="container footer-grid">
         <div>
-          <ConsudBrand compact />
+          <ConsudBrand compact logoUrl={logoUrl} />
           <p className="mt-4 text-sm leading-relaxed">
             Associação Pública Interfederativa de Direito Público dedicada à gestão regionalizada da
             saúde e às compras públicas compartilhadas no Sudoeste de Goiás.

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowUpRight, ClipboardCheck, FileSpreadsheet, MessageCircle, Newspaper } from "lucide-react";
-import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { transparencyCatalog, type TransparencyModuleConfig } from "@/lib/transparency-catalog";
 import { runPntpAudit } from "@/lib/pntp-audit";
@@ -9,8 +8,7 @@ import { getAtendimentoStats } from "@/lib/queries";
 export const dynamic = "force-dynamic";
 
 export default async function AdminDashboardPage() {
-  const [user, pntp, atendimento, countsRow, newsCountRow, muniCountRow] = await Promise.all([
-    requireUser(),
+  const [pntp, atendimento, countsRow, newsCountRow, muniCountRow] = await Promise.all([
     runPntpAudit(),
     getAtendimentoStats(),
     db().prepare("SELECT COUNT(*) AS total FROM transparency_records").get(),
@@ -26,8 +24,7 @@ export default async function AdminDashboardPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <span className="eyebrow">PAINEL DE GESTÃO · CONSUD GOIÁS</span>
-          <h1 className="m-0">Olá, {user.name.split(" ")[0]}</h1>
+          <h1 className="m-0">Visão geral</h1>
           <p className="mt-1 mb-0 text-sm">
             Gerencie publicações da transparência, notícias, municípios consorciados e protocolos do
             e-SIC e Ouvidoria.
@@ -35,7 +32,7 @@ export default async function AdminDashboardPage() {
         </div>
         <Link href="/admin/conferencia" className="button">
           <ClipboardCheck size={17} aria-hidden />
-          Conferência PNTP ({pntp.overallPercent}% · {pntp.sealEstimate})
+          Conferência PNTP ({pntp.overallPercent}%)
         </Link>
       </div>
 
@@ -51,14 +48,12 @@ export default async function AdminDashboardPage() {
           <span>De {totalRequests} protocolos registrados</span>
         </div>
         <div className="kpi-card">
-          <small>Notícias Publicadas / Base</small>
+          <small>Notícias cadastradas</small>
           <strong className="tabular">{Number(newsCountRow?.total ?? 0)}</strong>
-          <span>Comunicação oficial do consórcio</span>
         </div>
         <div className="kpi-card">
           <small>Municípios Consorciados</small>
           <strong className="tabular">{Number(muniCountRow?.total ?? 0)}</strong>
-          <span>Sudoeste Goiano</span>
         </div>
       </div>
 
@@ -80,7 +75,7 @@ export default async function AdminDashboardPage() {
             <Link
               key={mod.slug}
               href={`/admin/transparencia/${mod.slug}`}
-              className="flex items-center justify-between rounded-xl border border-slate-200 p-4 transition hover:border-emerald-700 hover:bg-emerald-50/40"
+              className="flex items-center justify-between rounded-md border border-slate-200 p-4 transition hover:border-emerald-700 hover:bg-emerald-50/40"
             >
               <div>
                 <span className="block text-xs font-bold uppercase text-emerald-900">
