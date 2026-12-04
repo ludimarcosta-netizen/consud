@@ -8,12 +8,14 @@ import { publishStatusLabels, type PublishStatus, type UserRoleType } from "@/li
 import { formatDate } from "@/lib/format";
 
 const imagePresets = [
-  { label: "Assembleia Geral", value: "/images/noticia-assembleia.jpg" },
-  { label: "Central de Compras / Medicamentos", value: "/images/noticia-compras.jpg" },
-  { label: "Diagnóstico por Imagem", value: "/images/noticia-exames.jpg" },
-  { label: "Transporte Sanitário Regional", value: "/images/noticia-transporte.jpg" },
-  { label: "Sede Policlínica Regional", value: "/images/hero-policlinica.jpg" },
-  { label: "Recepção / Atendimento", value: "/images/galeria-atendimento.jpg" },
+  { label: "Assembleia em Chapadão do Céu (2026)", value: "/images/news-assembleia-chapadao-2026.jpg" },
+  { label: "Central Farmacêutica / Pregão CBAF (2026)", value: "/images/news-pregao-cbaf-2026.jpg" },
+  { label: "Sistema de Compras PNCP em Jataí (2026)", value: "/images/news-sistema-pncp-jatai-2026.jpg" },
+  { label: "Equipamentos TI Sede Jataí (2026)", value: "/images/news-sede-informatica-jatai-2026.jpg" },
+  { label: "Plenária Assembleia em Jataí (2026)", value: "/images/news-assembleia-jatai-2026.jpg" },
+  { label: "Sede Administrativa Jataí (2025)", value: "/images/news-sede-jatai-2025.jpg" },
+  { label: "Fundação CONSUD GOIÁS (2024)", value: "/images/news-fundacao-consud-2024.jpg" },
+  { label: "Policlínica Regional (Fachada)", value: "/images/hero-policlinica.jpg" },
 ];
 
 export function AdminNewsManager({
@@ -32,7 +34,7 @@ export function AdminNewsManager({
   const [category, setCategory] = useState("Assembleia Geral");
   const [summary, setSummary] = useState("");
   const [content, setContent] = useState("");
-  const [imageUrl, setImageUrl] = useState("/images/noticia-assembleia.jpg");
+  const [imageUrl, setImageUrl] = useState("/images/news-assembleia-chapadao-2026.jpg");
   const [imageAlt, setImageAlt] = useState("Imagem institucional do CONSUD GOIÁS");
   const [featured, setFeatured] = useState(false);
   const [status, setStatus] = useState<PublishStatus>(userRole === "editor" ? "revisao" : "publicado");
@@ -46,7 +48,7 @@ export function AdminNewsManager({
     setCategory("Assembleia Geral");
     setSummary("");
     setContent("");
-    setImageUrl("/images/noticia-assembleia.jpg");
+    setImageUrl("/images/news-assembleia-chapadao-2026.jpg");
     setImageAlt("Imagem institucional do CONSUD GOIÁS");
     setFeatured(false);
     setStatus(userRole === "editor" ? "revisao" : "publicado");
@@ -61,7 +63,7 @@ export function AdminNewsManager({
     setCategory(item.category);
     setSummary(item.summary);
     setContent(item.content);
-    setImageUrl(item.imageUrl || "/images/noticia-assembleia.jpg");
+    setImageUrl(item.imageUrl || "/images/news-assembleia-chapadao-2026.jpg");
     setImageAlt(item.imageAlt || "Imagem institucional do CONSUD GOIÁS");
     setFeatured(item.featured);
     setStatus(item.status);

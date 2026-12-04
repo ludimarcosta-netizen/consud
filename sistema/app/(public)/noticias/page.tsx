@@ -24,10 +24,10 @@ export default async function NoticiasPage({
   const categories = [
     "Assembleia Geral",
     "Compras Compartilhadas",
-    "Credenciamento",
+    "Governança e Transparência",
+    "Estruturação",
+    "Institucional",
     "Saúde Regional",
-    "Transparência",
-    "Atendimento",
   ];
 
   return (

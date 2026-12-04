@@ -221,105 +221,153 @@ export async function runSeed() {
       );
   }
 
-  // 3. Notícias institucionais (6 matérias com imagens fictícias geradas)
+  // 3. Notícias reais do CONSUD GOIÁS (2024–2026) com imagens contextuais
   const news = [
     {
-      id: "news-01",
-      slug: "assembleia-geral-aprova-plano-regional-de-exames-2026",
-      title: "Assembleia Geral do CONSUD GOIÁS aprova expansão de exames e consultas especializadas para 2026",
+      id: "news-real-01",
+      slug: "assembleia-geral-chapadao-do-ceu-reconduz-diretoria-consud-2027-2028",
+      title:
+        "Assembleia Geral em Chapadão do Céu reconduz Geneilton Assis e Vinícius Terin na diretoria do CONSUD GOIÁS",
       summary:
-        "Prefeitos e secretários municipais de saúde do Sudoeste Goiano aprovaram o plano anual de ampliação da oferta regional em cardiologia, ortopedia e diagnóstico por imagem.",
-      content: `Em reunião ordinária da Assembleia Geral realizada na sede administrativa do CONSUD GOIÁS, em Jataí, os chefes do Executivo e gestores municipais de saúde aprovaram por unanimidade a expansão do credenciamento de média complexidade para o exercício de 2026.
+        "Prefeitos e secretários municipais de saúde reuniram-se em Chapadão do Céu em 26 de novembro de 2026 para eleição da diretoria do biênio 2027/2028 e alinhamento da assistência regional.",
+      content: `Em Assembleia Geral Ordinária realizada no município de Chapadão do Céu (GO), no dia 26 de novembro de 2026, os chefes do Poder Executivo dos municípios integrantes do Consórcio Intermunicipal de Saúde do Sudoeste de Goiás (CONSUD GOIÁS) definiram a condução da diretoria para o próximo mandato de dois anos (biênio 2027/2028).
 
-O novo pacote assistencial contempla mais de 18 mil procedimentos ambulatoriais e exames de imagem distribuídos proporcionalmente entre os municípios consorciados, reduzindo o tempo de espera na regulação regional.
+A eleição reconduziu o prefeito de Jataí, Geneilton Filho de Assis, à presidência do consórcio, ao lado do prefeito de Chapadão do Céu, Vinícius Marcondes Camargo Terin, na mesa diretora. O encontro contou com a presença da prefeita de Serranópolis, Zilmar Silva, além de gestores e secretários municipais de saúde dos municípios consorciados (Chapadão do Céu, Doverlândia, Jataí, Perolândia, Santa Rita do Araguaia e Serranópolis).
 
-Entre as prioridades pactuadas estão consultas em cardiologia, neurologia, ortopedia, oftalmologia, além de tomografias computadorizadas, ressonâncias magnéticas e ultrassonografias com laudo em até 72 horas.
+Convocada previamente pelo Diário Oficial Eletrônico do Município de Jataí, a reunião reforçou a cooperação interfederativa para ampliar a oferta regional de consultas especializadas, exames de média complexidade e compras públicas compartilhadas pelo SUS.
 
-Todos os contratos de programa, resoluções aprovadas e a ata integral da assembleia encontram-se disponíveis para consulta pública no Portal da Transparência do CONSUD GOIÁS.`,
+Fontes públicas consultadas: Diário Oficial Eletrônico de Jataí, Portal Oficial de Chapadão do Céu e Folha do Sudoeste (novembro de 2026).`,
       category: "Assembleia Geral",
-      imageUrl: "/images/noticia-assembleia.jpg",
-      imageAlt: "Prefeitos e secretários de saúde reunidos na Assembleia Geral do CONSUD GOIÁS",
+      imageUrl: "/images/news-assembleia-chapadao-2026.jpg",
+      imageAlt:
+        "Assembleia Geral de prefeitos e secretários municipais de saúde do CONSUD GOIÁS realizada em Chapadão do Céu",
       featured: 1,
-      publishedAt: "2026-11-24T10:30:00-03:00",
+      publishedAt: "2026-11-26T15:00:00-03:00",
     },
     {
-      id: "news-02",
-      slug: "compras-compartilhadas-geram-economia-de-28-em-medicamentos",
-      title: "Compras compartilhadas de medicamentos da atenção básica geram economia regional de 28,4%",
+      id: "news-real-02",
+      slug: "pregao-eletronico-01-2026-compra-compartilhada-medicamentos-cbaf",
+      title:
+        "CONSUD GOIÁS lança Pregão Eletrônico de R$ 9,63 milhões para compra compartilhada de medicamentos básicos (CBAF)",
       summary:
-        "Pregão Eletrônico SRP conduzido pelo CONSUD GOIÁS consolidou a demanda de 13 municípios e garantiu abastecimento regular das farmácias públicas.",
-      content: `O modelo de compras públicas compartilhadas por Sistema de Registro de Preços (SRP) coordenado pelo CONSUD GOIÁS resultou em economia média de 28,4% em relação aos preços de referência estaduais na aquisição de medicamentos essenciais e insumos hospitalares.
+        "Processo nº 058/2026 (Pregão Eletrônico nº 01/2026) reúne a demanda de Chapadão do Céu, Jataí, Perolândia, Santa Rita do Araguaia e Serranópolis sob a Lei nº 14.133/2021.",
+      content: `O Consórcio Intermunicipal de Saúde do Sudoeste de Goiás (CONSUD GOIÁS) publicou no Portal Nacional de Contratações Públicas (PNCP) o Pregão Eletrônico nº 01/2026 (Processo Administrativo nº 058/2026) destinado ao Registro de Preços para aquisição compartilhada de medicamentos e insumos farmacêuticos do Componente Básico da Assistência Farmacêutica (CBAF).
 
-Ao reunir a demanda de 13 municípios do Sudoeste Goiano em lotes regionais padronizados pela Lei nº 14.133/2021, o consórcio ampliou a competitividade entre distribuidoras e reduziu custos logísticos.
+Com valor global estimado em R$ 9.630.382,12, o certame consolida em lotes regionais o abastecimento das redes municipais de saúde de Chapadão do Céu, Jataí, Perolândia, Santa Rita do Araguaia e Serranópolis, nos termos da Nova Lei de Licitações e Contratos (Lei Federal nº 14.133/2021).
 
-Os editais, atas de registro de preços, propostas homologadas e empenhos emitidos estão publicados na íntegra no módulo de Licitações e Contratos do Portal da Transparência.`,
+A compra centralizada permite ganho de escala, redução de custos unitários para as prefeituras consorciadas e maior regularidade na entrega de medicamentos essenciais nas farmácias básicas do SUS na região.
+
+Fontes públicas consultadas: Portal Nacional de Contratações Públicas (PNCP) e Portal de Compras Públicas (outubro/novembro de 2026).`,
       category: "Compras Compartilhadas",
-      imageUrl: "/images/noticia-compras.jpg",
-      imageAlt: "Central logística farmacêutica com medicamentos organizados para os municípios",
+      imageUrl: "/images/news-pregao-cbaf-2026.jpg",
+      imageAlt:
+        "Farmacêuticos conferindo estoque organizado de medicamentos da atenção básica em central regional do Sudoeste de Goiás",
       featured: 0,
-      publishedAt: "2026-11-18T14:00:00-03:00",
+      publishedAt: "2026-10-28T10:00:00-03:00",
     },
     {
-      id: "news-03",
-      slug: "novo-chamamento-publico-credencia-clinicas-diagnostico-por-imagem",
-      title: "Aberto chamamento público para credenciamento de clínicas de diagnóstico por imagem no Sudoeste",
+      id: "news-real-03",
+      slug: "consud-implanta-sistema-eletronico-compras-integrado-pncp",
+      title: "CONSUD GOIÁS contrata sistema eletrônico de compras públicas integrado ao PNCP",
       summary:
-        "Edital de credenciamento contínuo permite que hospitais e clínicas habilitadas atendam pacientes regulados pelos municípios consorciados.",
-      content: `O CONSUD GOIÁS publicou o Edital de Chamamento Público nº 003/2026 para credenciamento de pessoas jurídicas especializadas na realização de exames de tomografia, ressonância magnética, endoscopia e ecocardiograma.
+        "Processo Administrativo nº 044/2026 (Dispensa nº 07/2026) digitaliza pregões, contratações diretas e procedimentos auxiliares do consórcio em Jataí.",
+      content: `Com foco em governança digital e transparência ativa, o CONSUD GOIÁS conduziu o Processo Administrativo nº 044/2026 (Dispensa de Licitação nº 07/2026) para contratação de sistema eletrônico de compras públicas com integração nativa ao Portal Nacional de Contratações Públicas (PNCP).
 
-O credenciamento permanece aberto durante todo o exercício de 2026, possibilitando a adesão de novos prestadores devidamente regularizados junto ao CNES e ao conselho de classe correspondente.
+A ferramenta possibilita a condução inteiramente digital de pregões eletrônicos, dispensas eletrônicas, inexigibilidades e procedimentos auxiliares previstos na Lei Federal nº 14.133/2021, ampliando a competitividade de fornecedores e o controle social dos gastos públicos.
 
-As regras de habilitação, tabela de valores remuneratórios e a relação de clínicas já credenciadas podem ser consultadas na área de Saúde Consorciada e Licitações.`,
-      category: "Credenciamento",
-      imageUrl: "/images/noticia-exames.jpg",
-      imageAlt: "Sala moderna de diagnóstico por imagem da rede regional credenciada",
+A operação ocorre a partir da sede administrativa do consórcio em Jataí (GO), conectando os setores de compras e as secretarias municipais de saúde dos entes consorciados.
+
+Fonte pública consultada: Portal Nacional de Contratações Públicas (PNCP) — CNPJ 58.072.373/0001-58 (2026).`,
+      category: "Governança e Transparência",
+      imageUrl: "/images/news-sistema-pncp-jatai-2026.jpg",
+      imageAlt:
+        "Analistas de compras públicas operando sistema eletrônico integrado ao PNCP em escritório administrativo de Jataí",
       featured: 0,
-      publishedAt: "2026-11-10T09:15:00-03:00",
+      publishedAt: "2026-09-15T14:20:00-03:00",
     },
     {
-      id: "news-04",
-      slug: "transporte-sanitario-regional-amplia-rotas-entre-municipios",
-      title: "Programa de Transporte Sanitário Regional integra novas rotas de atendimento especializado",
+      id: "news-real-04",
+      slug: "sede-consud-jatai-recebe-equipamentos-informatica-2026",
+      title:
+        "Sede administrativa do CONSUD GOIÁS em Jataí amplia infraestrutura com novos equipamentos de informática",
       summary:
-        "Veículos padronizados otimizam o deslocamento seguro de pacientes entre os municípios consorciados e os polos de média complexidade.",
-      content: `Com foco na humanização e segurança do paciente do SUS, o CONSUD GOIÁS atualizou a malha do Transporte Sanitário Eletivo Regional para atender usuários encaminhados pelas secretarias municipais de saúde.
+        "Processo Administrativo nº 048/2026 dotou os postos de trabalho da sede no Setor Sítios de Recreio Alvorada com computadores desktop, monitores e nobreaks.",
+      content: `Para sustentar a expansão dos processos compartilhados e do atendimento administrativo aos municípios do Sudoeste Goiano, o CONSUD GOIÁS realizou, por meio do Processo Administrativo nº 048/2026, a aquisição de equipamentos de informática para sua sede em Jataí – GO.
 
-As rotas operam com agendamento integrado junto à Central Regional de Regulação, garantindo previsibilidade de horários e acompanhamento técnico em conformidade com as normas sanitárias vigentes.`,
-      category: "Saúde Regional",
-      imageUrl: "/images/noticia-transporte.jpg",
-      imageAlt: "Frota branca de transporte sanitário e ambulâncias do consórcio",
+Foram incorporados computadores desktop, monitores e nobreaks destinados à estruturação completa dos postos de trabalho administrativos e técnicos localizados na Rua das Palmeiras, nº 460, Setor Sítios de Recreio Alvorada.
+
+O investimento fortalece a capacidade operacional da Secretaria Executiva, do departamento de licitações compartilhadas e das equipes responsáveis pelas prestações de contas junto aos municípios e ao TCM-GO.
+
+Fonte pública consultada: Portal Nacional de Contratações Públicas (PNCP) — Processo Administrativo nº 048/2026.`,
+      category: "Estruturação",
+      imageUrl: "/images/news-sede-informatica-jatai-2026.jpg",
+      imageAlt:
+        "Sala administrativa equipada com novos computadores, monitores e nobreaks na sede do CONSUD GOIÁS em Jataí",
       featured: 0,
-      publishedAt: "2026-10-29T16:20:00-03:00",
+      publishedAt: "2026-08-22T11:10:00-03:00",
     },
     {
-      id: "news-05",
-      slug: "portal-transparencia-consud-adequacao-matriz-pntp-tcm-go",
-      title: "Portal da Transparência do CONSUD GOIÁS incorpora matriz completa do PNTP e TCM-GO",
+      id: "news-real-05",
+      slug: "assembleia-geral-ordinaria-julho-2026-planejamento-assessoria-juridica",
+      title:
+        "Assembleia Geral em Jataí define planejamento regional da saúde e estruturação jurídica do CONSUD GOIÁS",
       summary:
-        "Nova plataforma digital reúne contratos de rateio, execução orçamentária em tempo real, e-SIC eletrônico e API de Dados Abertos.",
-      content: `O CONSUD GOIÁS colocou no ar a nova versão do seu Portal Institucional e da Transparência, estruturada de acordo com a Matriz de Critérios do Programa Nacional de Transparência Pública (PNTP / ATRICON) e as orientações do Tribunal de Contas dos Municípios de Goiás (TCM-GO).
+        "Reunião convocada em julho de 2026 alinhou pautas junto à CIR Sudoeste II e ao Hospital Estadual de Jataí, além do suporte jurídico em Direito Público e da Saúde.",
+      content: `Sob convocação oficial publicada no Diário Oficial Eletrônico de Jataí e presidência de Geneilton Filho de Assis, os prefeitos dos municípios consorciados participaram, em julho de 2026, da Assembleia Geral Ordinária do CONSUD GOIÁS.
 
-Entre as melhorias estão a publicação padronizada dos contratos de rateio por município, série histórica de 2024 a 2026, download imediato em formatos abertos (CSV e JSON) e sistema eletrônico de Ouvidoria e e-SIC com geração automática de protocolo.`,
-      category: "Transparência",
-      imageUrl: "/images/hero-policlinica.jpg",
-      imageAlt: "Fachada moderna do centro administrativo e policlínica regional do CONSUD GOIÁS",
+A agenda concentrou o alinhamento regional de atendimento especializado em sintonia com a Comissão Intergestores Regional (CIR) Sudoeste II e o fluxo de média e alta complexidade junto a unidades de referência, incluindo o Hospital Estadual de Jataí Dr. Serafim de Carvalho (HEJ).
+
+No âmbito administrativo, o consórcio também formalizou, pelos Processos Administrativos nº 006/2026 e nº 007/2026 (Art. 74, inciso III, alínea "c", da Lei nº 14.133/2021), a contratação de consultoria e assessoria jurídica especializada em Direito Público, Administrativo, Municipalista e da Saúde para respaldar contratos de rateio, credenciamentos e compras compartilhadas.
+
+Fontes públicas consultadas: Diário Oficial Eletrônico de Jataí, Prefeitura de Jataí (CIR Sudoeste II) e PNCP (2026).`,
+      category: "Assembleia Geral",
+      imageUrl: "/images/news-assembleia-jatai-2026.jpg",
+      imageAlt:
+        "Reunião plenária de prefeitos e gestores públicos de saúde da Região Sudoeste II em Jataí",
       featured: 0,
-      publishedAt: "2026-10-15T11:00:00-03:00",
+      publishedAt: "2026-07-14T16:00:00-03:00",
     },
     {
-      id: "news-06",
-      slug: "policlinica-regional-adota-protocolo-integrado-de-acolhimento",
-      title: "Unidades de atendimento regional reforçam protocolo de acessibilidade e acolhimento ao cidadão",
+      id: "news-real-06",
+      slug: "lei-municipal-jatai-fortalece-sede-consud-regiao-sudoeste-ii",
+      title:
+        "Lei Municipal de Jataí apoia instalação da sede do CONSUD GOIÁS e consolida polo regional do Sudoeste II",
       summary:
-        "Novos fluxos priorizam atendimento humanizado, sinalização acessível e integração com as equipes de regulação dos municípios.",
-      content: `As unidades vinculadas à rede regional de saúde do Sudoeste Goiano implantaram o novo protocolo unificado de recepção e acolhimento ao usuário do SUS.
+        "Lei Ordinária nº 4.871/2025 viabilizou suporte estrutural à sede administrativa em Jataí para atender mais de 230 mil habitantes na Região de Saúde Sudoeste II.",
+      content: `A atuação conjunta entre o município-polo de Jataí e os entes consorciados avançou com a sanção da Lei Ordinária Municipal nº 4.871/2025, que autorizou apoio institucional e cessão de uso de infraestrutura para o funcionamento regular do CONSUD GOIÁS no município.
 
-A iniciativa inclui guichês prioritários acessíveis, confirmação digital de agendamentos junto às secretarias municipais e canal direto com a Ouvidoria Regional do CONSUD GOIÁS para avaliação contínua dos serviços.`,
-      category: "Atendimento",
-      imageUrl: "/images/galeria-atendimento.jpg",
-      imageAlt: "Recepção moderna e acessível do centro regional de especialidades médicas",
+Instalado no Setor Sítios de Recreio Alvorada, em Jataí, o consórcio atua de forma integrada às pactuações da Secretaria de Estado da Saúde de Goiás (SES-GO) e do COSEMS/GO para a Região de Saúde Sudoeste II, que abrange uma população superior a 230 mil habitantes.
+
+A consolidação da sede física permitiu centralizar rotinas administrativas, ampliar o diálogo com os secretários municipais de saúde e acelerar a preparação de credenciamentos e pregões regionais.
+
+Fontes públicas consultadas: Legislação Municipal de Jataí (Lei nº 4.871/2025), SES-GO e COSEMS/GO.`,
+      category: "Institucional",
+      imageUrl: "/images/news-sede-jatai-2025.jpg",
+      imageAlt:
+        "Fachada diurna da sede administrativa institucional do CONSUD GOIÁS em bairro arborizado de Jataí",
       featured: 0,
-      publishedAt: "2026-10-02T08:45:00-03:00",
+      publishedAt: "2025-08-15T09:30:00-03:00",
+    },
+    {
+      id: "news-real-07",
+      slug: "municipios-sudoeste-goias-fundam-consud-e-aprovam-estatuto-social",
+      title:
+        "Municípios do Sudoeste de Goiás fundam o CONSUD GOIÁS em Assembleia Geral e aprovam Estatuto Social",
+      summary:
+        "Criado em 19 de abril de 2024 em assembleia de prefeitos em Jataí, o consórcio aprovou seu Estatuto Social em julho de 2024 e publicou os atos nos Diários Oficiais.",
+      content: `Em Assembleia Geral realizada em 19 de abril de 2024, municípios do Sudoeste goiano formalizaram a criação do Consórcio Intermunicipal de Saúde do Sudoeste de Goiás (CONSUD GOIÁS), autarquia interfederativa voltada à gestão associada de ações e serviços de saúde pelo SUS.
+
+Na assembleia de fundação, o então prefeito de Jataí, Humberto Machado, foi eleito o primeiro presidente do consórcio, contando com a participação ativa dos prefeitos de Chapadão do Céu (Vinícius Terin), Serranópolis (Tárcio Dutra), Santa Rita do Araguaia (Carlos Tadeu Rocha Vieira), Perolândia (Grete Elisa Balz Rocha) e Doverlândia (Genilva Kátia Rodrigues de Assis).
+
+Em sequência, em 5 de julho de 2024, a Assembleia Geral aprovou o Estatuto Social do CONSUD GOIÁS (Ata nº 02/2024), cujo extrato foi publicado em outubro de 2024 no Diário Oficial Eletrônico do Município de Jataí e no Diário Oficial do Estado de Goiás, consolidando sua estrutura jurídica e financeira.
+
+Fontes públicas consultadas: Jornal A Tribuna (22/04/2024), Jataí News e Prefeitura de Santa Rita do Araguaia (extrato do Estatuto Social).`,
+      category: "Institucional",
+      imageUrl: "/images/news-fundacao-consud-2024.jpg",
+      imageAlt:
+        "Prefeitos do Sudoeste de Goiás assinando o protocolo de fundação do CONSUD GOIÁS em solenidade oficial em Jataí",
+      featured: 0,
+      publishedAt: "2024-04-22T10:00:00-03:00",
     },
   ];
 
