@@ -82,13 +82,6 @@ export function Header({ logoUrl }: { logoUrl: string }) {
       </a>
       <div className="utility">
         <div className="container utility-inner">
-          <div>
-            <span className="utility-mobile-title">CONSUD GOIÁS · Sudoeste Goiano</span>
-            <span className="utility-desktop-title">
-              <strong>Consórcio Intermunicipal de Saúde do Sudoeste de Goiás</strong>
-              <span>CNPJ 58.072.373/0001-58 · Sede em Jataí – GO</span>
-            </span>
-          </div>
           <div className="utility-links">
             <AccessibilityTools />
             <Link href="/atendimento/e-sic">e-SIC</Link>
@@ -182,11 +175,14 @@ export function Footer({ logoUrl }: { logoUrl: string }) {
       <div className="container footer-grid">
         <div>
           <ConsudBrand compact logoUrl={logoUrl} />
-          <p className="mt-4 text-sm leading-relaxed">
+          <p className="mt-4 text-sm font-semibold">
+            Consórcio Intermunicipal de Saúde do Sudoeste de Goiás
+          </p>
+          <p className="mt-2 text-sm leading-relaxed">
             Associação Pública Interfederativa de Direito Público dedicada à gestão regionalizada da
             saúde e às compras públicas compartilhadas no Sudoeste de Goiás.
           </p>
-          <p className="mt-2 text-xs text-slate-600">CNPJ: 58.072.373/0001-58</p>
+          <p className="mt-2 text-xs text-slate-600">CNPJ 58.072.373/0001-58 · Sede em Jataí – GO</p>
         </div>
 
         <section className="footer-column" aria-labelledby="footer-sede">
