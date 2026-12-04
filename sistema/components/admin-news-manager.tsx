@@ -8,13 +8,13 @@ import { publishStatusLabels, type PublishStatus, type UserRoleType } from "@/li
 import { formatDate } from "@/lib/format";
 
 const imagePresets = [
-  { label: "Assembleia em Chapadão do Céu (2026)", value: "/images/news-assembleia-chapadao-2026.jpg" },
+  { label: "Assembleia em Chapadão do Céu (2026 - Foto real)", value: "/images/news-assembleia-chapadao-2026-real.jpg" },
   { label: "Central Farmacêutica / Pregão CBAF (2026)", value: "/images/news-pregao-cbaf-2026.jpg" },
   { label: "Sistema de Compras PNCP em Jataí (2026)", value: "/images/news-sistema-pncp-jatai-2026.jpg" },
   { label: "Equipamentos TI Sede Jataí (2026)", value: "/images/news-sede-informatica-jatai-2026.jpg" },
-  { label: "Plenária Assembleia em Jataí (2026)", value: "/images/news-assembleia-jatai-2026.jpg" },
+  { label: "Plenária Assembleia em Jataí (2026 - Foto real)", value: "/images/news-assembleia-jatai-2026-real.jpg" },
   { label: "Sede Administrativa Jataí (2025)", value: "/images/news-sede-jatai-2025.jpg" },
-  { label: "Fundação CONSUD GOIÁS (2024)", value: "/images/news-fundacao-consud-2024.jpg" },
+  { label: "Fundação CONSUD GOIÁS (2024 - Foto real)", value: "/images/news-fundacao-consud-2024-real.jpg" },
   { label: "Policlínica Regional (Fachada)", value: "/images/hero-policlinica.jpg" },
 ];
 
@@ -34,7 +34,7 @@ export function AdminNewsManager({
   const [category, setCategory] = useState("Assembleia Geral");
   const [summary, setSummary] = useState("");
   const [content, setContent] = useState("");
-  const [imageUrl, setImageUrl] = useState("/images/news-assembleia-chapadao-2026.jpg");
+  const [imageUrl, setImageUrl] = useState("/images/news-assembleia-chapadao-2026-real.jpg");
   const [imageAlt, setImageAlt] = useState("Imagem institucional do CONSUD GOIÁS");
   const [featured, setFeatured] = useState(false);
   const [status, setStatus] = useState<PublishStatus>(userRole === "editor" ? "revisao" : "publicado");
@@ -48,7 +48,7 @@ export function AdminNewsManager({
     setCategory("Assembleia Geral");
     setSummary("");
     setContent("");
-    setImageUrl("/images/news-assembleia-chapadao-2026.jpg");
+    setImageUrl("/images/news-assembleia-chapadao-2026-real.jpg");
     setImageAlt("Imagem institucional do CONSUD GOIÁS");
     setFeatured(false);
     setStatus(userRole === "editor" ? "revisao" : "publicado");
@@ -63,7 +63,7 @@ export function AdminNewsManager({
     setCategory(item.category);
     setSummary(item.summary);
     setContent(item.content);
-    setImageUrl(item.imageUrl || "/images/news-assembleia-chapadao-2026.jpg");
+    setImageUrl(item.imageUrl || "/images/news-assembleia-chapadao-2026-real.jpg");
     setImageAlt(item.imageAlt || "Imagem institucional do CONSUD GOIÁS");
     setFeatured(item.featured);
     setStatus(item.status);

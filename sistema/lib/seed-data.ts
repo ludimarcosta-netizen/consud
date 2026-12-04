@@ -238,9 +238,9 @@ Convocada previamente pelo Diário Oficial Eletrônico do Município de Jataí, 
 
 Fontes públicas consultadas: Diário Oficial Eletrônico de Jataí, Portal Oficial de Chapadão do Céu e Folha do Sudoeste (novembro de 2026).`,
       category: "Assembleia Geral",
-      imageUrl: "/images/news-assembleia-chapadao-2026.jpg",
+      imageUrl: "/images/news-assembleia-chapadao-2026-real.jpg",
       imageAlt:
-        "Assembleia Geral de prefeitos e secretários municipais de saúde do CONSUD GOIÁS realizada em Chapadão do Céu",
+        "Prefeitos, lideranças e secretários de saúde reunidos na Assembleia Geral do CONSUD GOIÁS em Chapadão do Céu (Foto: Folha do Sudoeste / Divulgação)",
       featured: 1,
       publishedAt: "2026-11-26T15:00:00-03:00",
     },
@@ -319,13 +319,13 @@ A agenda concentrou o alinhamento regional de atendimento especializado em sinto
 
 No âmbito administrativo, o consórcio também formalizou, pelos Processos Administrativos nº 006/2026 e nº 007/2026 (Art. 74, inciso III, alínea "c", da Lei nº 14.133/2021), a contratação de consultoria e assessoria jurídica especializada em Direito Público, Administrativo, Municipalista e da Saúde para respaldar contratos de rateio, credenciamentos e compras compartilhadas.
 
-Fontes públicas consultadas: Diário Oficial Eletrônico de Jataí, Prefeitura de Jataí (CIR Sudoeste II) e PNCP (2026).`,
+Fontes públicas consultadas: Diário Oficial Eletrônico de Jataí, Folha do Sudoeste (29/07/2026), Prefeitura de Jataí (CIR Sudoeste II) e PNCP (2026).`,
       category: "Assembleia Geral",
-      imageUrl: "/images/news-assembleia-jatai-2026.jpg",
+      imageUrl: "/images/news-assembleia-jatai-2026-real.jpg",
       imageAlt:
-        "Reunião plenária de prefeitos e gestores públicos de saúde da Região Sudoeste II em Jataí",
+        "Reunião plenária da Assembleia Geral do CONSUD GOIÁS com apresentação do Relatório Institucional de 2026 em Jataí (Foto: Folha do Sudoeste / Divulgação)",
       featured: 0,
-      publishedAt: "2026-07-14T16:00:00-03:00",
+      publishedAt: "2026-07-28T16:00:00-03:00",
     },
     {
       id: "news-real-06",
@@ -363,9 +363,9 @@ Em sequência, em 5 de julho de 2024, a Assembleia Geral aprovou o Estatuto Soci
 
 Fontes públicas consultadas: Jornal A Tribuna (22/04/2024), Jataí News e Prefeitura de Santa Rita do Araguaia (extrato do Estatuto Social).`,
       category: "Institucional",
-      imageUrl: "/images/news-fundacao-consud-2024.jpg",
+      imageUrl: "/images/news-fundacao-consud-2024-real.jpg",
       imageAlt:
-        "Prefeitos do Sudoeste de Goiás assinando o protocolo de fundação do CONSUD GOIÁS em solenidade oficial em Jataí",
+        "Prefeitos Humberto Machado (Jataí), Vinícius Terin (Chapadão do Céu) e Tárcio Dutra (Serranópolis) na criação do CONSUD GOIÁS em Jataí (Foto: Jornal A Tribuna / Divulgação)",
       featured: 0,
       publishedAt: "2024-04-22T10:00:00-03:00",
     },
