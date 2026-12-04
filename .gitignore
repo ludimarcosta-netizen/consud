@@ -23,3 +23,6 @@ sistema/.env.*
 
 # Agent local caches
 .codegraph/
+
+# Local logo assets
+/.logos/
