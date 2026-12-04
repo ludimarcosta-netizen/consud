@@ -228,8 +228,7 @@ export function Footer({ logoUrl }: { logoUrl: string }) {
       <div className="footer-bottom">
         <div className="container">
           <span>
-            CONSUD GOIÁS — Consórcio Intermunicipal de Saúde do Sudoeste de Goiás (Dados de
-            demonstração)
+            CONSUD GOIÁS — Consórcio Intermunicipal de Saúde do Sudoeste de Goiás
           </span>
           <Link href="/transparencia/criterios" className="inline-flex items-center gap-1 underline">
             Conformidade PNTP / ATRICON / TCM-GO <ArrowUpRight size={14} aria-hidden />
