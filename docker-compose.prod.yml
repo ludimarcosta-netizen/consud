@@ -1,0 +1,44 @@
+# Compose de producao (Dokploy). Deploy sem queda via docker rollout: o Dokploy usa este
+# arquivo (Compose Path = ./docker-compose.prod.yml). Sem container_name e sem ports no host.
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    pull_policy: build
+    restart: unless-stopped
+    init: true
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      SQLITE_PATH: /app/database/consud.db
+      SQLITE_JOURNAL_MODE: WAL
+      AUTO_SEED_DEMO: ${AUTO_SEED_DEMO:-true}
+      APP_ORIGIN: ${APP_ORIGIN:-https://consud.minhanuvem.dev.br}
+    volumes:
+      - consud_database:/app/database
+    expose:
+      - "3000"
+    networks:
+      - consud_internal
+      - dokploy-network
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 25s
+      retries: 3
+
+networks:
+  consud_internal:
+    driver: bridge
+  dokploy-network:
+    external: true
+
+volumes:
+  consud_database:
