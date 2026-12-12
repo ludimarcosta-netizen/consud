@@ -1,14 +1,14 @@
 .public-portal {
-  --brand-accent: #00647a;
-  --primary: #68d9ed;
-  --primary-active: #9be8f4;
-  --pale: #e7f7fb;
-  --border: #bddde9;
-  --deep: #071d4b;
-  --brand-blue: #092c99;
-  --brand-navy: #071d4b;
-  --blue-pale: #edf4ff;
-  --portal-surface: #f7f9fd;
+  --brand-accent: #41685d;
+  --primary: #bcdcd3;
+  --primary-active: #d3e8e2;
+  --pale: #e6efed;
+  --border: #c5d3dc;
+  --deep: #183c56;
+  --brand-blue: #204b6b;
+  --brand-navy: #183c56;
+  --blue-pale: #f3f6f8;
+  --portal-surface: #f3f6f8;
   background: var(--portal-surface);
   min-height: 100vh;
 }
@@ -73,7 +73,7 @@
   background: var(--canvas);
   color: var(--brand-navy);
   border: 1px solid var(--soft);
-  box-shadow: 0 10px 28px #071d4b24;
+  box-shadow: 0 10px 28px #183c5624;
   z-index: 60;
   border-radius: 10px;
 }
@@ -162,7 +162,7 @@
   padding: 10px;
   border-radius: 8px;
   border: 1px solid var(--soft);
-  box-shadow: 0 12px 32px #071d4b26;
+  box-shadow: 0 12px 32px #183c5626;
 }
 
 .mobile-navigation nav a {
@@ -323,7 +323,7 @@
 }
 
 .civic-welcome p {
-  color: #edf4ff;
+  color: #f3f6f8;
   font-size: 1rem;
   line-height: 1.6;
   margin-bottom: 22px;
@@ -354,7 +354,7 @@
   border-radius: 8px;
   overflow: hidden;
   aspect-ratio: 16 / 10;
-  background: #051633;
+  background: #10293b;
 }
 
 .hero-photo-frame img {
@@ -789,7 +789,7 @@
 
 .citizen-banner {
   background: var(--blue-pale);
-  border: 1px solid #c8d9ef;
+  border: 1px solid #c5d3dc;
   border-radius: 8px;
   padding: 28px 32px;
   display: flex;
