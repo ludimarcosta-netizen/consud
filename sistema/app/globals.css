@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --primary: #73a99c;
-  --primary-active: #8dbbb0;
-  --pale: #e6efed;
+  --primary: #2cc4a8;
+  --primary-active: #6fd8c4;
+  --pale: #e3f4f1;
   --ink: #0f1720;
-  --deep: #204b6b;
+  --deep: #0a2a43;
   --body: #3d4852;
   --muted: #52606d;
   --canvas: #ffffff;
   --soft: #dce3e8;
-  --border: #c5d3dc;
+  --border: #d5e3ec;
   --field-border: #6d7b85;
   --field-bg: #fafcfd;
   --negative: #a72027;
@@ -242,8 +242,8 @@ p {
 }
 
 .badge.blue {
-  background: #f3f6f8;
-  color: #204b6b;
+  background: #f4f8fb;
+  color: #0a2a43;
 }
 
 .badge.warn {
@@ -289,8 +289,8 @@ p {
 }
 
 .notice.info {
-  background: #f3f6f8;
-  border-color: #c5d3dc;
+  background: #f4f8fb;
+  border-color: #d5e3ec;
 }
 
 .notice strong {
@@ -527,7 +527,7 @@ select:focus {
   background: var(--canvas);
   border: 1px solid #e5e3df;
   border-radius: 8px;
-  box-shadow: 0 8px 20px #204b6b14;
+  box-shadow: 0 8px 20px #0a2a4314;
 }
 
 @media (min-width: 1100px) {
@@ -670,5 +670,5 @@ select:focus {
   border: 1px solid var(--soft);
   border-radius: 16px;
   padding: 32px;
-  box-shadow: 0 10px 30px #204b6b10;
+  box-shadow: 0 10px 30px #0a2a4310;
 }
