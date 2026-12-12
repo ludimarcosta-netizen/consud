@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+@theme {
+  --color-sky-50: #e8f1f7;
+  --color-sky-600: #0b5c8a;
+  --color-sky-700: #0b5c8a;
+  --color-sky-800: #0a4a70;
+  --color-emerald-50: #e3f4f1;
+  --color-emerald-200: #b6e2da;
+  --color-emerald-700: #0b7a6c;
+  --color-emerald-800: #0a6358;
+  --color-emerald-900: #0a4f46;
+}
+
+
 :root {
   --primary: #2cc4a8;
   --primary-active: #6fd8c4;
